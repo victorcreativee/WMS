@@ -1,0 +1,10 @@
+/Users/Victorcreativee/Desktop/DATA/PossibleMindset/Projects/WMS/backend/auth-service/src/main/java/com/smartwaste/authservice/AuthServiceApplication.java
+/Users/Victorcreativee/Desktop/DATA/PossibleMindset/Projects/WMS/backend/auth-service/src/main/java/com/smartwaste/authservice/config/SecurityConfig.java
+/Users/Victorcreativee/Desktop/DATA/PossibleMindset/Projects/WMS/backend/auth-service/src/main/java/com/smartwaste/authservice/controller/AuthController.java
+/Users/Victorcreativee/Desktop/DATA/PossibleMindset/Projects/WMS/backend/auth-service/src/main/java/com/smartwaste/authservice/dto/AuthResponse.java
+/Users/Victorcreativee/Desktop/DATA/PossibleMindset/Projects/WMS/backend/auth-service/src/main/java/com/smartwaste/authservice/dto/LoginRequest.java
+/Users/Victorcreativee/Desktop/DATA/PossibleMindset/Projects/WMS/backend/auth-service/src/main/java/com/smartwaste/authservice/dto/RegisterRequest.java
+/Users/Victorcreativee/Desktop/DATA/PossibleMindset/Projects/WMS/backend/auth-service/src/main/java/com/smartwaste/authservice/entity/User.java
+/Users/Victorcreativee/Desktop/DATA/PossibleMindset/Projects/WMS/backend/auth-service/src/main/java/com/smartwaste/authservice/repository/UserRepository.java
+/Users/Victorcreativee/Desktop/DATA/PossibleMindset/Projects/WMS/backend/auth-service/src/main/java/com/smartwaste/authservice/security/JwtUtil.java
+/Users/Victorcreativee/Desktop/DATA/PossibleMindset/Projects/WMS/backend/auth-service/src/main/java/com/smartwaste/authservice/service/AuthService.java

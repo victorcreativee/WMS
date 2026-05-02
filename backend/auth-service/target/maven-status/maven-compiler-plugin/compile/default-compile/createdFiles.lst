@@ -1,0 +1,11 @@
+com/smartwaste/authservice/repository/UserRepository.class
+com/smartwaste/authservice/controller/AuthController.class
+com/smartwaste/authservice/entity/User.class
+com/smartwaste/authservice/AuthServiceApplication.class
+com/smartwaste/authservice/dto/RegisterRequest.class
+com/smartwaste/authservice/entity/User$UserBuilder.class
+com/smartwaste/authservice/dto/LoginRequest.class
+com/smartwaste/authservice/config/SecurityConfig.class
+com/smartwaste/authservice/security/JwtUtil.class
+com/smartwaste/authservice/service/AuthService.class
+com/smartwaste/authservice/dto/AuthResponse.class

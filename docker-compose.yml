@@ -1,0 +1,19 @@
+version: "3.8"
+
+services:
+  auth-db:
+    image: mysql:8.0
+    container_name: smartwaste-auth-db
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpassword
+      MYSQL_DATABASE: smartwaste_auth_db
+      MYSQL_USER: smartwaste_auth_user
+      MYSQL_PASSWORD: smartwaste_auth_pass
+    ports:
+      - "3310:3306"
+    volumes:
+      - auth_db_data:/var/lib/mysql
+
+volumes:
+  auth_db_data:
